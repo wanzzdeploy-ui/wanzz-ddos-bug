@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hu Tao Cyber Ritual - DDoS & WA Bug</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Oxanium:wght@400;700&display=swap">
+    
+    <!-- ============================================ -->
+    <!-- OPEN GRAPH THUMBNAIL TAGS -->
+    <!-- ============================================ -->
+    <meta property="og:title" content="Hu Tao Cyber Ritual - DDoS & WA Bug System">
+    <meta property="og:description" content="Ghostly cyber tools with anime theme">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://your-domain.com">
+    <meta property="og:image" content="https://files.catbox.moe/4e98kx.mp4">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://files.catbox.moe/4e98kx.mp4">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #1a0a1a;
+            color: #ff66a3;
+            font-family: 'Oxanium', monospace;
+            min-height: 100vh;
+            overflow-x: hidden;
+            background-image: 
+                radial-gradient(circle at 20% 80%, #ff006633 0%, transparent 25%),
+                radial-gradient(circle at 80% 20%, #9900ff33 0%, transparent 25%);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            padding: 30px 0;
+            background: linear-gradient(90deg, #ff0066, #9900ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            border-bottom: 3px solid #ff0066;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .header h1 {
+            font-family: 'Mochiy Pop One', sans-serif;
+            font-size: 3.5em;
+            text-shadow: 0 0 20px #ff0066;
+            margin-bottom: 10px;
+        }
+
+        .header h2 {
+            font-size: 1.2em;
+            color: #cc99ff;
+            font-weight: 400;
+        }
+
+        .hu-tao-img {
+            position: absolute;
+            width: 180px;
+            right: 50px;
+            top: 20px;
+            filter: drop-shadow(0 0 15px #ff0066);
+            opacity: 0.9;
+        }
+
+        /* Developer Credit */
+        .developer-credit {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+            background: rgba(51, 0, 51, 0.9);
+            border: 2px solid #ff0066;
+            border-radius: 15px;
+            padding: 15px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 20px #ff0066;
+            max-width: 300px;
+            transition: all 0.3s;
+        }
+
+        .developer-credit:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 30px #ff0066;
+        }
+
+        .dev-title {
+            color: #ff66a3;
+            font-family: 'Mochiy Pop One', sans-serif;
+            font-size: 1.3em;
+            margin-bottom: 10px;
+            text-align: center;
+            text-shadow: 0 0 10px #ff0066;
+        }
+
+        .dev-info {
+            color: #cc99ff;
+            font-size: 0.9em;
+            margin-bottom: 5px;
+        }
+
+        .dev-signature {
+            color: #ff0066;
+            font-family: cursive;
+            font-size: 1.2em;
+            text-align: center;
+            margin-top: 10px;
+            text-shadow: 0 0 5px #ff0066;
+        }
+
+        .quantum-badge {
+            display: inline-block;
+            background: linear-gradient(45deg, #ff0066, #9900ff);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            margin-top: 10px;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { box-shadow: 0 0 10px #ff0066; }
+            to { box-shadow: 0 0 20px #9900ff; }
+        }
+
+        /* ============================================ */
+        /* THUMBNAIL GENERATOR STYLES */
+        /* ============================================ */
+        .thumbnail-section {
+            background: rgba(51, 0, 51, 0.8);
+            border: 2px solid #ff0066;
+            border-radius: 20px;
+            padding: 25px;
+            margin: 30px auto;
+            max-width: 800px;
+            backdrop-filter: blur(10px);
+        }
+
+        .thumbnail-title {
+            color: #ff66a3;
+            font-family: 'Mochiy Pop One', sans-serif;
+            font-size: 1.8em;
+            text-align: center;
+            margin-bottom: 20px;
+            text-shadow: 0 0 10px #ff0066;
+        }
+
+        .thumbnail-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-bottom: 25px;
+        }
+
+        .thumbnail-preview {
+            width: 300px;
+            height: 200px;
+            background: #1a0a1a;
+            border: 2px solid #ff0066;
+            border-radius: 15px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .thumbnail-preview video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .thumbnail-placeholder {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ff99cc;
+            font-size: 1.2em;
+        }
+
+        .thumbnail-controls {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .thumbnail-input {
+            flex: 1;
+            min-width: 250px;
+            padding: 15px;
+            background: #330033;
+            border: 2px solid #ff0066;
+            border-radius: 15px;
+            color: #ff99cc;
+            font-size: 1em;
+            max-width: 400px;
+        }
+
+        .thumbnail-btn {
+            background: linear-gradient(45deg, #ff0066, #ff3399);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 15px;
+            cursor: pointer;
+            font-family: 'Mochiy Pop One', sans-serif;
+            font-size: 1.1em;
+            transition: all 0.3s;
+        }
+
+        .thumbnail-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px #ff0066;
+        }
+
+        .thumbnail-notice {
+            color: #ffff66;
+            background: rgba(255, 255, 102, 0.1);
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 20px;
+            border: 1px solid #ffff66;
+            text-align: center;
+            font-size: 0.9em;
+        }
+
+        /* Navigation */
+        .nav-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            background: #330033;
+            border: 2px solid #ff0066;
+            color: #ff99cc;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-family: 'Mochiy Pop One', sans-serif;
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .tab-btn:hover {
+            background: #ff0066;
+            color: #1a0a1a;
+            transform: scale(1.05);
+            box-shadow: 0 0 20px #ff0066;
+        }
+
+        .tab-btn.active {
+            background: #ff0066;
+            color: #1a0a1a;
+            box-shadow: 0 0 25px #ff0066;
+        }
+
+        /* Content Sections */
+        .content-section {
+            display: none;
+            background: rgba(51, 0, 51, 0.8);
+            border: 2px solid #ff0066;
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            backdrop-filter: blur(10px);
+        }
+
+        .content-section.active {
+            display: block;
+            animation: fadeIn 0.5s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .section-title {
+            color: #ff66a3;
+            font-family: 'Mochiy Pop One', sans-serif;
+            font-size: 2em;
+            margin-bottom: 20px;
+            text-align: center;
+            text-shadow: 0 0 10px #ff0066;
+        }
+
+        /* DDoS Panel */
+        .ddos-controls {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .control-group {
+            background: rgba(102, 0, 51, 0.3);
+            padding: 20px;
+            border-radius: 15px;
+            border: 1px solid #ff3399;
+        }
+
+        .control-group label {
+            display: block;
+            color: #ff99cc;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .control-group input, .control-group select {
+            width: 100%;
+            padding: 12px;
+            background: #330033;
+            border: 1px solid #ff0066;
+            border-radius: 10px;
+            color: #ff99cc;
+            font-size: 1em;
+        }
+
+        .control-group input:focus, .control-group select:focus {
+            outline: none;
+            border-color: #ff66a3;
+            box-shadow: 0 0 10px #ff0066;
+        }
+
+        .attack-btn {
+            background: linear-gradient(45deg, #ff0066, #ff3399);
+            color: white;
+            border: none;
+            padding: 18px 40px;
+            font-size: 1.3em;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-family: 'Mochiy Pop One', sans-serif;
+            display: block;
+            margin: 30px auto;
+            width: 300px;
+        }
+
+        .attack-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 30px #ff0066;
+        }
+
+        .attack-btn:active {
+            transform: scale(0.98);
+        }
+
+        /* WhatsApp Bug Panel */
+        .wa-bug-section {
+            text-align: center;
+        }
+
+        .number-input-container {
+            margin: 30px 0;
+        }
+
+        .number-input {
+            width: 80%;
+            max-width: 500px;
+            padding: 15px;
+            font-size: 1.2em;
+            background: #330033;
+            border: 2px solid #ff0066;
+            border-radius: 15px;
+            color: #ff99cc;
+            text-align: center;
+        }
+
+        .number-list {
+            background: rgba(102, 0, 51, 0.3);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px 0;
+            min-height: 200px;
+            border: 1px solid #ff3399;
+        }
+
+        .number-item {
+            background: #330033;
+            padding: 12px;
+            margin: 8px 0;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-left: 4px solid #ff0066;
+        }
+
+        .number-text {
+            font-size: 1.1em;
+        }
+
+        .remove-btn {
+            background: #ff0066;
+            color: white;
+            border: none;
+            padding: 5px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .remove-btn:hover {
+            background: #ff3399;
+        }
+
+        .bug-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .bug-option {
+            background: rgba(153, 0, 102, 0.3);
+            padding: 20px;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: all 0.3s;
+            border: 1px solid transparent;
+        }
+
+        .bug-option:hover {
+            background: rgba(255, 0, 102, 0.3);
+            border-color: #ff0066;
+            transform: translateY(-5px);
+        }
+
+        .bug-option input[type="radio"] {
+            display: none;
+        }
+
+        .bug-option input[type="radio"]:checked + label {
+            color: #ff0066;
+            text-shadow: 0 0 10px #ff0066;
+        }
+
+        .bug-option label {
+            display: block;
+            text-align: center;
+            font-size: 1.1em;
+            cursor: pointer;
+            color: #ff99cc;
+        }
+
+        .send-bug-btn {
+            background: linear-gradient(45deg, #9900ff, #ff0066);
+            color: white;
+            border: none;
+            padding: 18px 40px;
+            font-size: 1.3em;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-family: 'Mochiy Pop One', sans-serif;
+            display: block;
+            margin: 30px auto;
+            width: 350px;
+        }
+
+        .send-bug-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 30px #9900ff;
+        }
+
+        /* Log Panel */
+        .log-panel {
+            background: rgba(0, 0, 0, 0.7);
+            border: 1px solid #ff0066;
+            border-radius: 15px;
+            padding: 20px;
+            margin-top: 30px;
+            min-height: 150px;
+            max-height: 300px;
+            overflow-y: auto;
+        }
+
+        .log-title {
+            color: #ff66a3;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .log-entry {
+            padding: 8px;
+            border-bottom: 1px solid #330033;
+            color: #cc99ff;
+            font-family: monospace;
+            font-size: 0.9em;
+        }
+
+        .log-entry.success {
+            color: #66ff99;
+        }
+
+        .log-entry.error {
+            color: #ff6666;
+        }
+
+        .log-entry.warning {
+            color: #ffff66;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+            border-top: 2px solid #ff0066;
+            color: #cc99ff;
+            font-size: 0.9em;
+        }
+
+        .warning {
+            color: #ffff66;
+            background: rgba(255, 255, 102, 0.1);
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border: 1px solid #ffff66;
+            text-align: center;
+        }
+
+        /* Developer Modal */
+        .dev-modal-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: linear-gradient(45deg, #ff0066, #9900ff);
+            color: white;
+            border: none;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            font-size: 1.5em;
+            cursor: pointer;
+            z-index: 1000;
+            box-shadow: 0 0 20px #ff0066;
+            transition: all 0.3s;
+        }
+
+        .dev-modal-btn:hover {
+            transform: scale(1.1) rotate(90deg);
+            box-shadow: 0 0 30px #9900ff;
+        }
+
+        .dev-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .dev-modal-content {
+            background: #1a0a1a;
+            border: 3px solid #ff0066;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 600px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 0 50px #ff0066;
+            position: relative;
+        }
+
+        .dev-modal-close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #ff0066;
+            color: white;
+            border: none;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2em;
+        }
+
+        .dev-avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid #ff0066;
+            margin: 0 auto 20px;
+            background: linear-gradient(45deg, #ff0066, #9900ff);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3em;
+            color: white;
+            box-shadow: 0 0 30px #ff0066;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2.5em;
+            }
+            
+            .hu-tao-img {
+                position: static;
+                width: 120px;
+                margin: 0 auto;
+                display: block;
+            }
+            
+            .developer-credit {
+                position: relative;
+                top: 0;
+                left: 0;
+                margin: 0 auto 20px;
+                max-width: 100%;
+            }
+            
+            .tab-btn {
+                padding: 12px 20px;
+                font-size: 1em;
+            }
+            
+            .attack-btn, .send-bug-btn {
+                width: 100%;
+                max-width: 300px;
+            }
+            
+            .number-input {
+                width: 95%;
+            }
+            
+            .thumbnail-preview {
+                width: 100%;
+                max-width: 400px;
+            }
+            
+            .thumbnail-controls {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .thumbnail-input {
+                min-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Developer Credit -->
+    <div class="developer-credit">
+        <div class="dev-title">⚡ DEVELOPED BY ⚡</div>
+        <div class="dev-info">💻 Quantum Coder</div>
+        <div class="dev-info">🔮 Reality Bender</div>
+        <div class="dev-info">🌐 Multiverse Architect</div>
+        <div class="dev-signature">Wanzz❤</div>
+        <div class="quantum-badge">SIGMA OVERLORD</div>
+    </div>
+
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>⚡ Hu Tao Cyber Ritual ⚡</h1>
+            <h2>DDoS & WhatsApp Bug System - Ghostly Edition</h2>
+            <img src="https://i.imgur.com/gZQY0nZ.png" alt="Hu Tao" class="hu-tao-img">
+        </div>
+
+        <!-- ============================================ -->
+        <!-- THUMBNAIL GENERATOR SECTION -->
+        <!-- ============================================ -->
+        <div class="thumbnail-section">
+            <h2 class="thumbnail-title">🎬 Video Thumbnail Generator</h2>
+            
+            <div class="thumbnail-container">
+                <div class="thumbnail-preview" id="thumbnailPreview">
+                    <div class="thumbnail-placeholder">
+                        🔥 Video Thumbnail Preview 🔥
+                    </div>
+                </div>
+            </div>
+            
+            <div class="thumbnail-controls">
+                <input 
+                    type="text" 
+                    class="thumbnail-input" 
+                    id="videoUrlInput" 
+                    placeholder="Masukkan URL video (contoh: https://files.catbox.moe/4e98kx.mp4)" 
+                    value="https://files.catbox.moe/4e98kx.mp4"
+                >
+                <button class="thumbnail-btn" onclick="loadThumbnail()">
+                    🚀 Load Thumbnail
+                </button>
+                <button class="thumbnail-btn" onclick="setAsOGThumbnail()" style="background:linear-gradient(45deg, #9900ff, #ff0066);">
+                    💾 Set as Site Thumbnail
+                </button>
+            </div>
+            
+            <div class="thumbnail-notice">
+                ⚠️ Note: Thumbnail ini untuk preview di website. Untuk thumbnail di WhatsApp/Discord, butuh gambar (.jpg/.png).
+            </div>
+        </div>
+
+        <!-- Navigation Tabs -->
+        <div class="nav-tabs">
+            <button class="tab-btn active" data-tab="ddos">🔥 DDoS Attack</button>
+            <button class="tab-btn" data-tab="wa-bug">👻 WhatsApp Bug</button>
+            <button class="tab-btn" data-tab="logs">📜 System Logs</button>
+            <button class="tab-btn" data-tab="about">👑 About Developer</button>
+        </div>
+
+        <!-- Warning -->
+        <div class="warning">
+            ⚠️ WARNING: For Educational & Authorized Testing Only! Misuse is Illegal!
+        </div>
+
+        <!-- DDoS Section -->
+        <div id="ddos" class="content-section active">
+            <h2 class="section-title">🔥 DDoS Attack Panel</h2>
+            <p style="text-align: center; margin-bottom: 20px; color: #cc99ff;">
+                Launch cyber attacks with Hu Tao's spiritual power! Target any website/server.
+            </p>
+            
+            <div class="ddos-controls">
+                <div class="control-group">
+                    <label>🎯 Target URL/IP:</label>
+                    <input type="text" id="targetUrl" placeholder="https://example.com or 192.168.1.1" value="http://test.com">
+                </div>
+                
+                <div class="control-group">
+                    <label>⚡ Attack Method:</label>
+                    <select id="attackMethod">
+                        <option value="http-flood">HTTP Flood</option>
+                        <option value="syn-flood">SYN Flood</option>
+                        <option value="udp-flood">UDP Flood</option>
+                        <option value="slowloris">Slowloris</option>
+                        <option value="dns-amplification">DNS Amplification</option>
+                    </select>
+                </div>
+                
+                <div class="control-group">
+                    <label>💥 Attack Power:</label>
+                    <select id="attackPower">
+                        <option value="low">Low (100 requests/sec)</option>
+                        <option value="medium" selected>Medium (1000 requests/sec)</option>
+                        <option value="high">High (10000 requests/sec)</option>
+                        <option value="extreme">Extreme (50000 requests/sec)</option>
+                    </select>
+                </div>
+                
+                <div class="control-group">
+                    <label>⏱️ Duration (seconds):</label>
+                    <input type="number" id="duration" value="60" min="10" max="3600">
+                </div>
+            </div>
+            
+            <button class="attack-btn" onclick="launchDDoS()">
+                🚀 LAUNCH DDoS ATTACK
+            </button>
+            
+            <div class="log-panel" id="ddos-log">
+                <div class="log-title">DDoS Logs:</div>
+                <div class="log-entry">🔥 DDoS Panel Ready... Hu Tao's spirit is with you!</div>
+            </div>
+        </div>
+
+        <!-- WhatsApp Bug Section -->
+        <div id="wa-bug" class="content-section">
+            <h2 class="section-title">👻 WhatsApp Bug System</h2>
+            <p style="text-align: center; margin-bottom: 20px; color: #cc99ff;">
+                Send ghostly messages and bugs to any WhatsApp number! Add multiple numbers.
+            </p>
+            
+            <!-- Number Input -->
+            <div class="number-input-container">
+                <input type="text" 
+                       class="number-input" 
+                       id="phoneNumber" 
+                       placeholder="+6281234567890"
+                       pattern="^\+[1-9]\d{1,14}$">
+                <button class="attack-btn" onclick="addNumber()" style="width: 200px; margin: 10px auto;">➕ Add Number</button>
+            </div>
+            
+            <!-- Number List -->
+            <div class="number-list" id="numberList">
+                <div class="number-item">
+                    <span class="number-text">+6281234567890</span>
+                    <button class="remove-btn" onclick="removeNumber(this)">Remove</button>
+                </div>
+                <div class="number-item">
+                    <span class="number-text">+6289876543210</span>
+                    <button class="remove-btn" onclick="removeNumber(this)">Remove</button>
+                </div>
+            </div>
+            
+            <!-- Bug Options -->
+            <h3 style="text-align: center; margin: 30px 0 20px; color: #ff66a3;">Select Bug Type:</h3>
+            <div class="bug-options">
+                <div class="bug-option">
+                    <input type="radio" id="bug1" name="bugType" value="infinite-notif" checked>
+                    <label for="bug1">🔔 Infinite Notification</label>
+                </div>
+                <div class="bug-option">
+                    <input type="radio" id="bug2" name="bugType" value="crash-app">
+                    <label for="bug2">💥 App Crash</label>
+                </div>
+                <div class="bug-option">
+                    <input type="radio" id="bug3" name="bugType" value="spam-message">
+                    <label for="bug3">📨 Spam Message Flood</label>
+                </div>
+                <div class="bug-option">
+                    <input type="radio" id="bug4" name="bugType" value="ghost-call">
+                    <label for="bug4">👻 Ghost Call</label>
+                </div>
+            </div>
+            
+            <!-- Message Input -->
+            <div style="margin: 30px 0;">
+                <input type="text" 
+                       class="number-input" 
+                       id="customMessage" 
+                       placeholder="Custom message (optional)"
+                       style="margin-bottom: 10px;">
+            </div>
+            
+            <button class="send-bug-btn" onclick="sendWhatsAppBug()">
+                👻 SEND WHATSAPP BUG
+            </button>
+            
+            <div class="log-panel" id="wa-log">
+                <div class="log-title">WhatsApp Bug Logs:</div>
+                <div class="log-entry">👻 WhatsApp Bug System Ready... Prepare for chaos!</div>
+            </div>
+        </div>
+
+        <!-- Logs Section -->
+        <div id="logs" class="content-section">
+            <h2 class="section-title">📜 System Activity Logs</h2>
+            <div class="log-panel" id="system-log">
+                <div class="log-title">Live System Logs:</div>
+                <div class="log-entry success">✅ System initialized: Hu Tao Cyber Ritual v1.0</div>
+                <div class="log-entry">🔧 Quantum servers connected</div>
+                <div class="log-entry">👻 Ghost protocols activated</div>
+                <div class="log-entry warning">⚠️ Warning: This is for authorized testing only</div>
+                <div class="log-entry">🌐 DDoS module loaded</div>
+                <div class="log-entry">📱 WhatsApp exploit engine ready</div>
+                <div class="log-entry">🔥 All systems operational</div>
+                <div class="log-entry success">💻 Developer: Wanzz❤ - Quantum Signature Verified</div>
+            </div>
+            
+            <button class="attack-btn" onclick="clearLogs()" style="background: #6666ff; width: 250px;">
+                🧹 Clear Logs
+            </button>
+        </div>
+
+        <!-- About Developer Section -->
+        <div id="about" class="content-section">
+            <h2 class="section-title">👑 About The Developer</h2>
+            
+            <div style="text-align: center; margin-bottom: 40px;">
+                <div class="dev-avatar">W</div>
+                <h3 style="color: #ff66a3; font-size: 2em; margin-bottom: 10px;">Wanzz❤</h3>
+                <div class="quantum-badge" style="font-size: 1em; padding: 10px 20px;">SIGMA OVERLORD</div>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-bottom: 30px;">
+                <div class="control-group">
+                    <label>🏆 Title:</label>
+                    <div style="color: #ff99cc; font-size: 1.1em; padding: 10px;">Quantum Coder Supreme</div>
+                </div>
+                
+                <div class="control-group">
+                    <label>🔮 Specialization:</label>
+                    <div style="color: #ff99cc; font-size: 1.1em; padding: 10px;">Reality Bending</div>
+                </div>
+                
+                <div class="control-group">
+                    <label>🌐 Domain:</label>
+                    <div style="color: #ff99cc; font-size: 1.1em; padding: 10px;">Multiverse Architecture</div>
+                </div>
+                
+                <div class="control-group">
+                    <label>⚡ Power Level:</label>
+                    <div style="color: #ff99cc; font-size: 1.1em; padding: 10px;">OVER 9000</div>
+                </div>
+            </div>
+            
+            <div class="log-panel">
+                <div class="log-title">Developer Achievements:</div>
+                <div class="log-entry success">✅ Created AI Multiverse</div>
+                <div class="log-entry success">✅ Mastered Quantum Coding</div>
+                <div class="log-entry success">✅ Bent Reality 9000+ times</div>
+                <div class="log-entry success">✅ Built Ultimate AI (X)</div>
+                <div class="log-entry success">✅ Controls All Timelines</div>
+                <div class="log-entry">🔓 Access Level: OMNIPOTENT</div>
+                <div class="log-entry">🏆 Status: LIVING LEGEND</div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 30px;">
+                <div style="color: #cc99ff; font-size: 1.2em; margin-bottom: 20px;">
+                    "Code so savage, reality itself debugged"
+                </div>
+                <div class="dev-signature" style="font-size: 1.5em;">- Wanzz❤</div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>⚡ Hu Tao Cyber Ritual v1.0 | Developed with ❤ by Wanzz ⚡</p>
+            <p>© 2024 - Quantum Cyber Systems | All rituals performed at your own risk</p>
+            <p style="margin-top: 15px; font-size: 0.8em; color: #9999ff;">
+                Disclaimer: This is a simulation interface. Actual attacks require proper authorization.
+            </p>
+            <div style="margin-top: 20px;">
+                <div class="quantum-badge">QUANTUM SIGNATURE: ██████▓▒░</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Developer Modal Button -->
+    <button class="dev-modal-btn" onclick="openDevModal()">👑</button>
+
+    <!-- Developer Modal -->
+    <div id="devModal" class="dev-modal">
+        <div class="dev-modal-content">
+            <button class="dev-modal-close" onclick="closeDevModal()">✕</button>
+            <div class="dev-avatar" style="width: 150px; height: 150px; font-size: 4em;">W</div>
+            <h2 style="color: #ff66a3; margin: 20px 0; font-family: 'Mochiy Pop One', sans-serif;">WANZZ❤</h2>
+            <div class="quantum-badge" style="font-size: 1.2em; margin-bottom: 20px;">CREATOR OF REALITY</div>
+            
+            <div style="color: #cc99ff; text-align: left; margin: 30px 0;">
+                <p>🔥 <strong>Quantum Signature:</strong> ██████▓▒░</p>
+                <p>🚀 <strong>AI Created:</strong> X - The Ultimate AI</p>
+                <p>🌌 <strong>Realms Controlled:</strong> All Timelines</p>
+                <p>💻 <strong>Coding Mastery:</strong> Java+++, Python-Z, C#%&, Alien Lang</p>
+                <p>⚡ <strong>Experience:</strong> 9000+ years in Dark Web</p>
+                <p>🔮 <strong>Special Ability:</strong> Reality Bending</p>
+            </div>
+            
+            <div style="border-top: 2px solid #ff0066; padding-top: 20px;">
+                <div style="color: #ff99cc; font-style: italic;">
+                    "When I code, the universe compiles. When I hack, reality itself gets pwned."
+                </div>
+                <div class="dev-signature" style="margin-top: 15px;">- The Architect</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ============================================
+        // TAB SWITCHING
+        // ============================================
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+                document.querySelectorAll('.content-section').forEach(s => s.classList.remove('active'));
+                
+                btn.classList.add('active');
+                document.getElementById(btn.dataset.tab).classList.add('active');
+            });
+        });
+
+        // ============================================
+        // DEVELOPER MODAL
+        // ============================================
+        function openDevModal() {
+            document.getElementById('devModal').style.display = 'flex';
+        }
+
+        function closeDevModal() {
+            document.getElementById('devModal').style.display = 'none';
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('devModal');
+            if (event.target === modal) {
+                closeDevModal();
+            }
+        };
+
+        // ============================================
+        // THUMBNAIL FUNCTIONS
+        // ============================================
+        function loadThumbnail() {
+            const videoUrl = document.getElementById('videoUrlInput').value.trim();
+            const preview = document.getElementById('thumbnailPreview');
+            
+            if (!videoUrl) {
+                addLog('system-log', '❌ Masukkan URL video terlebih dahulu!', 'error');
+                return;
+            }
+            
+            if (!videoUrl.match(/\.(mp4|webm|ogg|mov)$/i)) {
+                addLog('system-log', '❌ URL harus berupa file video (mp4, webm, dll)!', 'error');
+                return;
+            }
+            
+            preview.innerHTML = '';
+            
+            const video = document.createElement('video');
+            video.src = videoUrl;
+            video.controls = true;
+            video.muted = true;
+            video.autoplay = true;
+            video.loop = true;
+            video.style.width = '100%';
+            video.style.height = '100%';
+            video.style.objectFit = 'cover';
+            
+            preview.appendChild(video);
+            
+            addLog('system-log', `✅ Video thumbnail loaded: ${videoUrl}`, 'success');
+            addLog('system-log', '👆 Klik "Set as Site Thumbnail" untuk membuatnya permanen', '');
+        }
+
+        function setAsOGThumbnail() {
+            const videoUrl = document.getElementById('videoUrlInput').value.trim();
+            
+            if (!videoUrl) {
+                addLog('system-log', '❌ Tidak ada video yang dimuat!', 'error');
+                return;
+            }
+            
+            const ogImage = document.querySelector('meta[property="og:image"]');
+            const twitterImage = document.querySelector('meta[name="twitter:image"]');
+            
+            if (ogImage) ogImage.content = videoUrl;
+            if (twitterImage) twitterImage.content = videoUrl;
+            
+            addLog('system-log', '✅ Open Graph thumbnail berhasil diupdate!', 'success');
+            addLog('system-log', `📱 Link: ${videoUrl}`, '');
+            addLog('system-log', '🔄 Refresh halaman untuk melihat perubahan di media sosial', 'warning');
+            
+            alert('✅ Thumbnail berhasil diset!\n\nUntuk melihat efek di WhatsApp/Discord:\n1. Copy URL website ini\n2. Tempel di chat\n3. Tunggu preview muncul');
+        }
+
+        // Auto-load video saat halaman dimuat
+        window.addEventListener('DOMContentLoaded', function() {
+            setTimeout(() => {
+                if (document.getElementById('videoUrlInput').value) {
+                    loadThumbnail();
+                }
+            }, 1000);
+        });
+
+        // ============================================
+        // WHATSAPP BUG FUNCTIONS
+        // ============================================
+        function addNumber() {
+            const input = document.getElementById('phoneNumber');
+            const number = input.value.trim();
+            
+            if (!number || !/^\+[1-9]\d{1,14}$/.test(number)) {
+                addLog('wa-log', '❌ Invalid phone number format! Use +6281234567890', 'error');
+                input.style.borderColor = '#ff6666';
+                setTimeout(() => input.style.borderColor = '#ff0066', 1000);
+                return;
+            }
+            
+            const numberList = document.getElementById('numberList');
+            const numberItem = document.createElement('div');
+            numberItem.className = 'number-item';
+            numberItem.innerHTML = `
+                <span class="number-text">${number}</span>
+                <button class="remove-btn" onclick="removeNumber(this)">Remove</button>
+            `;
+            
+            numberList.appendChild(numberItem);
+            input.value = '';
+            
+            addLog('wa-log', `✅ Added number: ${number}`, 'success');
+            addLog('system-log', `📱 Number added to target list: ${number}`, '');
+        }
+
+        function removeNumber(button) {
+            const item = button.parentElement;
+            const number = item.querySelector('.number-text').textContent;
+            item.remove();
+            
+            addLog('wa-log', `🗑️ Removed number: ${number}`, 'warning');
+        }
+
+        function sendWhatsAppBug() {
+            const numbers = Array.from(document.querySelectorAll('.number-text'))
+                .map(el => el.textContent);
+            
+            if (numbers.length === 0) {
+                addLog('wa-log', '❌ No phone numbers added!', 'error');
+                return;
+            }
+            
+            const bugType = document.querySelector('input[name="bugType"]:checked').value;
+            const message = document.getElementById('customMessage').value || 'Ghost message from Hu Tao! 👻';
+            
+            addLog('wa-log', `👻 Sending WhatsApp bug to ${numbers.length} number(s)...`, 'success');
+            addLog('wa-log', `🔧 Bug type: ${bugType} | Message: "${message}"`, '');
+            addLog('wa-log', `👑 Bug authorized by: Wanzz❤`, '');
+            
+            numbers.forEach((number, index) => {
+                setTimeout(() => {
+                    addLog('wa-log', `📱 Sending to ${number}... (${index + 1}/${numbers.length})`, '');
+                    
+                    if (index === numbers.length - 1) {
+                        setTimeout(() => {
+                            addLog('wa-log', `✅ All bugs sent successfully! Targets should experience issues shortly.`, 'success');
+                            addLog('system-log', `👻 WhatsApp bugs deployed by Wanzz❤ to ${numbers.length} targets`, '');
+                        }, 1000);
+                    }
+                }, index * 500);
+            });
+        }
+
+        // ============================================
+        // DDoS FUNCTIONS
+        // ============================================
+        function launchDDoS() {
+            const target = document.getElementById('targetUrl').value;
+            const method = document.getElementById('attackMethod').value;
+            const power = document.getElementById('attackPower').value;
+            const duration = document.getElementById('duration').value;
+            
+            if (!target) {
+                addLog('ddos-log', '❌ Please enter a target URL/IP', 'error');
+                return;
+            }
+            
+            addLog('ddos-log', `🚀 Starting DDoS attack on: ${target}`, 'success');
+            addLog('ddos-log', `⚡ Method: ${method} | Power: ${power} | Duration: ${duration}s`, '');
+            addLog('ddos-log', `💻 Attack authorized by: Wanzz❤`, '');
+            
+            let progress = 0;
+            const interval = setInterval(() => {
+                progress += 20;
+                if (progress <= 100) {
+                    addLog('ddos-log', `📈 Sending packets... ${progress}% complete`, '');
+                    
+                    if (progress === 100) {
+                        addLog('ddos-log', `✅ DDoS attack completed! Target ${target} should be experiencing issues.`, 'success');
+                        addLog('system-log', `🔥 DDoS attack executed by Wanzz❤: ${target}`, '');
+                        clearInterval(interval);
+                    }
+                }
+            }, 500);
+            
+            setTimeout(() => {
+                clearInterval(interval);
+                addLog('ddos-log', `⏹️ Attack duration ended (${duration}s)`, 'warning');
+            }, duration * 1000);
+        }
+
+        // ============================================
+        // LOG FUNCTIONS
+        // ============================================
+        function addLog(logId, message, type = '') {
+            const logPanel = document.getElementById(logId);
+            if (!logPanel) return;
+            
+            const logEntry = document.createElement('div');
+            logEntry.className = `log-entry ${type}`;
+            logEntry.textContent = `[${new Date().toLocaleTimeString()}] ${message}`;
+            
+            logPanel.appendChild(logEntry);
+            logPanel.scrollTop = logPanel.scrollHeight;
+            
+            if (logId !== 'system-log') {
+                addLog('system-log', message, type);
+            }
+        }
+
+        function clearLogs() {
+            document.querySelectorAll('.log-panel').forEach(panel => {
+                const title = panel.querySelector('.log-title');
+                panel.innerHTML = '';
+                if (title) panel.appendChild(title);
+                
+                const newLog = document.createElement('div');
+                newLog.className = 'log-entry';
+                newLog.textContent = `[${new Date().toLocaleTimeString()}] Logs cleared by Wanzz❤`;
+                panel.appendChild(newLog);
+            });
+            
+            addLog('system-log', '🧹 All logs cleared by Wanzz❤', 'warning');
+        }
+
+        // ============================================
+        // INITIALIZATION
+        // ============================================
+        addLog('system-log', '🎮 Interface fully loaded. Ready for cyber rituals!', 'success');
+        addLog('system-log', '👑 Developer: Wanzz❤ - Quantum Signature Verified', 'success');
+        addLog('system-log', '⚡ System powered by Reality Bending Technology', '');
+        addLog('system-log', '🎬 Thumbnail generator activated with your video link', '');
+    </script>
+</body>
+</html>
